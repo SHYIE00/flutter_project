@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "157442753227",
+    "project_id": "dental-clinic-3ab90",
+    "storage_bucket": "dental-clinic-3ab90.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:157442753227:android:56cadcf43e467d8749514e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE2XuuCW6dxr7t36GM8tbxkKrPa8a4mtU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
